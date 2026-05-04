@@ -1,0 +1,34 @@
+Chapter 1 - Why is SEO so important: https://nextjs.org/learn/seo/introduction-to-seo
+Chapter 2 - Search Systems: https://nextjs.org/learn/seo/search-systems
+Chapter 3 - What are Web Crawlers: https://nextjs.org/learn/seo/web-crawlers
+Chapter 4 - Crawling and Indexing: https://nextjs.org/learn/seo/crawling-and-indexing
+Chapter 5 - What are HTTP Status Codes: https://nextjs.org/learn/seo/http-status-codes
+Chapter 6 - What is a robots.txt File: https://nextjs.org/learn/seo/robots-txt
+Chapter 7 - XML Sitemaps: https://nextjs.org/learn/seo/xml-sitemaps
+Chapter 8 - Special Meta Tags for Search Engines: https://nextjs.org/learn/seo/metatags
+Chapter 9 - What are Canonical Tags: https://nextjs.org/learn/seo/canonical
+Chapter 10 - Rendering and Ranking: https://nextjs.org/learn/seo/rendering-and-ranking
+Chapter 11 - Rendering Strategies: https://nextjs.org/learn/seo/rendering-strategies
+Chapter 12 - What about AMP: https://nextjs.org/learn/seo/amp
+Chapter 13 - URL Structure: https://nextjs.org/learn/seo/url-structure
+Chapter 14 - Metadata: https://nextjs.org/learn/seo/metadata
+Chapter 15 - On Page SEO: https://nextjs.org/learn/seo/on-page-seo
+Chapter 16 - Web Performance & Core Web Vitals: https://nextjs.org/learn/seo/web-performance
+Chapter 17 - Web Vitals Overview: https://nextjs.org/learn/seo/vitals-overview
+Chapter 18 - Largest Contentful Paint (LCP): https://nextjs.org/learn/seo/lcp
+Chapter 19 - First Input Delay (FID): https://nextjs.org/learn/seo/fid
+Chapter 20 - Cumulative Layout Shift (CLS): https://nextjs.org/learn/seo/cls
+Chapter 21 - SEO Impact: https://nextjs.org/learn/seo/seo-impact
+Chapter 22 - Improving your Core Web Vitals: https://nextjs.org/learn/seo/improve
+Chapter 23 - Introducing Lighthouse: https://nextjs.org/learn/seo/lighthouse
+Chapter 24 - Automatic Image Optimization: https://nextjs.org/learn/seo/images
+Chapter 25 - Dynamic Imports: https://nextjs.org/learn/seo/dynamic-imports
+Chapter 26 - Dynamic Imports for Components: https://nextjs.org/learn/seo/dynamic-import-components
+Chapter 27 - Optimizing Fonts: https://nextjs.org/learn/seo/fonts
+Chapter 28 - Optimizing Third-Party Scripts: https://nextjs.org/learn/seo/third-party-scripts
+Chapter 29 - Monitoring your Core Web Vitals: https://nextjs.org/learn/seo/monitor
+Chapter 30 - Next.js Speed Insights: https://nextjs.org/learn/seo/nextjs-speed-insights
+Chapter 31 - Custom Reporting: https://nextjs.org/learn/seo/custom-reporting
+Chapter 32 - Other Tools: https://nextjs.org/learn/seo/other-tools
+Chapter 33 - Data Studio (Chrome User Experience Report): https://nextjs.org/learn/seo/data-studio
+Chapter 34 - Next Steps: https://nextjs.org/learn/seo/next-steps
